@@ -1,0 +1,1 @@
+work/dynamic_test.o: dynamic_test.c ../include/lab2-api.h
